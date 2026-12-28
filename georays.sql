@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 11, 2026 at 04:04 AM
+-- Generation Time: Dec 28, 2026 at 12:20 AM
 -- Server version: 12.3.3-MariaDB-ubu2404
 -- PHP Version: 8.5.13
 
@@ -35,7 +35,8 @@ CREATE TABLE `accounts` (
   `levels` int(11) NOT NULL DEFAULT 0,
   `creatorpoints` int(11) NOT NULL DEFAULT 0,
   `likedlevels` text NOT NULL DEFAULT '0',
-  `dislikedlevels` text NOT NULL DEFAULT '0'
+  `dislikedlevels` text NOT NULL DEFAULT '0',
+  `ismod` smallint(6) NOT NULL DEFAULT 0
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
