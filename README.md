@@ -3,6 +3,8 @@ This repository contains the source code of the backend servers for the game geo
 
 If you're looking to download the game please go to [the main repo](https://github.com/Geometry-Rays/geometry-rays).
 
+This server supports every version of the geometry rays client (although all it does for legacy 1.0 and legacy 1.1 is send the latest version number)
+
 If you're looking to make a geometry rays private server read below
 
 # Private Server guide
