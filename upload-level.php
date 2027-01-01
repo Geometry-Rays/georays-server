@@ -11,8 +11,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $diff = $_POST['diff'];
     $now = time();
 
-    $name = str_replace([';', "\r", "\n"], '', (string)($_POST['name'] ?? ''));
-    $desc = str_replace([';', "\r", "\n"], '', (string)($_POST['desc'] ?? ''));
+    $name = str_replace([';', "\r", "\n", ""], '', (string)($_POST['name'] ?? ''));
+    $desc = str_replace([';', "\r", "\n", ""], '', (string)($_POST['desc'] ?? ''));
 
     if ($diff > 5) {
         exit("Difficulty limit exceeded!");
