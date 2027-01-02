@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 28, 2026 at 12:20 AM
+-- Generation Time: Jan 02, 2027 at 03:57 AM
 -- Server version: 12.3.3-MariaDB-ubu2404
--- PHP Version: 8.5.13
+-- PHP Version: 8.5.14
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -73,6 +73,20 @@ CREATE TABLE `levels` (
   `updated` bigint(20) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `splashtexts`
+--
+
+CREATE TABLE `splashtexts` (
+  `id` int(11) NOT NULL,
+  `content` text NOT NULL,
+  `color` text DEFAULT NULL,
+  `size` int(11) DEFAULT NULL,
+  `extra` text DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 --
 -- Indexes for dumped tables
 --
@@ -96,6 +110,12 @@ ALTER TABLE `levels`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `splashtexts`
+--
+ALTER TABLE `splashtexts`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- AUTO_INCREMENT for dumped tables
 --
 
@@ -115,6 +135,12 @@ ALTER TABLE `levelpacks`
 -- AUTO_INCREMENT for table `levels`
 --
 ALTER TABLE `levels`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `splashtexts`
+--
+ALTER TABLE `splashtexts`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 
